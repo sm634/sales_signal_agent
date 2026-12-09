@@ -1,0 +1,31 @@
+{
+  "category": "signal",
+  "signal_type": "procurement_cancellation",
+  "event": "Procurement cancelled",
+  "named_bank": "Amber Demo Bank S.A.",
+  "evidence_quote": "informuje o unieważnieniu postępowania",
+  "english_summary": "Amber Demo Bank cancelled tender PL-2026-LOR-01 and dropped the lending redesign programme in its current form.",
+  "use_case": "loan_origination",
+  "persona": "COO",
+  "dimensions": {
+    "change": 0,
+    "fit": 0,
+    "timing": 0,
+    "access": 0
+  },
+  "confidence": 0.9,
+  "rationale": "Withdrawal supersedes the tender and the linked programme.",
+  "suggested_angle": "Ask whether the redesign is paused, re-scoped or replaced; do not chase the tender.",
+  "tags": [
+    "procurement",
+    "cancelled"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": null,
+  "linked_project": "Retail loan origination redesign programme",
+  "missing": "Reason for cancellation and any re-scoped programme not stated.",
+  "private_data_detected": false
+}

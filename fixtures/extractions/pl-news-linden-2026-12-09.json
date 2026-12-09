@@ -1,0 +1,31 @@
+{
+  "category": "signal",
+  "signal_type": "leadership_change",
+  "event": "Executive change",
+  "named_bank": "Linden Demo Bank S.A.",
+  "evidence_quote": "przegląd procesów obsługi klienta i uproszczenie architektury systemów front-office w ciągu 100 dni",
+  "english_summary": "Linden Demo Bank appointed a new CIO from 1 January 2027, who plans to review customer-service processes and simplify front-office systems within 100 days.",
+  "use_case": "customer_service",
+  "persona": "CIO",
+  "dimensions": {
+    "change": 3,
+    "fit": 2,
+    "timing": 2,
+    "access": 3
+  },
+  "confidence": 0.85,
+  "rationale": "New board-level CIO with a stated 100-day front-office simplification mandate.",
+  "suggested_angle": "Start with the CIO's 100-day review of customer-service processes.",
+  "tags": [
+    "leadership",
+    "front_office"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": null,
+  "linked_project": null,
+  "missing": "Budget and whether a vendor review is planned are not stated.",
+  "private_data_detected": false
+}

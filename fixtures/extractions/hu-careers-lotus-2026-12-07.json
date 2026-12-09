@@ -1,0 +1,30 @@
+{
+  "category": "noise",
+  "signal_type": "none",
+  "event": "Generic hiring",
+  "named_bank": "Lotus Demo Bank Zrt.",
+  "evidence_quote": "Lotus Demo Bank Zrt. is looking for a full-time branch cashier for its Debrecen branch.",
+  "english_summary": "Lotus Demo Bank is hiring a branch cashier in Debrecen.",
+  "use_case": "none",
+  "persona": null,
+  "dimensions": {
+    "change": 0,
+    "fit": 0,
+    "timing": 0,
+    "access": 0
+  },
+  "confidence": 0.95,
+  "rationale": "Branch cashier is not a target persona.",
+  "suggested_angle": "No action.",
+  "tags": [
+    "hiring"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": null,
+  "linked_project": null,
+  "missing": "Nothing material.",
+  "private_data_detected": false
+}

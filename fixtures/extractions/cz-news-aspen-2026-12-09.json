@@ -1,0 +1,30 @@
+{
+  "category": "anti_signal",
+  "signal_type": "none",
+  "event": "Acquired",
+  "named_bank": "Aspen Demo Bank a.s.",
+  "evidence_quote": "Do té doby banka pozastavuje nové investiční projekty",
+  "english_summary": "Vltava Demo Financial Group agreed to acquire Aspen Demo Bank (closing mid-2027); the bank is pausing new investment projects.",
+  "use_case": "none",
+  "persona": null,
+  "dimensions": {
+    "change": 0,
+    "fit": 0,
+    "timing": 0,
+    "access": 0
+  },
+  "confidence": 0.9,
+  "rationale": "Acquisition announced; the target freezes new projects until closing.",
+  "suggested_angle": "Suppress outreach; track the acquirer's integration plans instead.",
+  "tags": [
+    "m_and_a"
+  ],
+  "anti_signal_type": "acquired",
+  "anti_signal_note": "Being acquired by Vltava Demo Financial Group; new investment projects paused until mid-2027.",
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": null,
+  "linked_project": null,
+  "missing": "Nothing material.",
+  "private_data_detected": false
+}

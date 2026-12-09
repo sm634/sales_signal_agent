@@ -1,0 +1,31 @@
+{
+  "category": "signal",
+  "signal_type": "procurement_update",
+  "event": "Procurement deadline extended",
+  "named_bank": "Cedar Demo Bank S.A.",
+  "evidence_quote": "Termenul-limită pentru depunerea ofertelor se prelungește de la 13.12.2026 la 20.12.2026",
+  "english_summary": "Cedar Demo Bank extended the customer-service workflow tender deadline from 13 to 20 December 2026.",
+  "use_case": "customer_service",
+  "persona": "Head of Customer Service",
+  "dimensions": {
+    "change": 3,
+    "fit": 3,
+    "timing": 3,
+    "access": 2
+  },
+  "confidence": 0.9,
+  "rationale": "Linked update to the open servicing tender; more time to respond, other terms unchanged.",
+  "suggested_angle": "Use the extra week for clarification questions on scope.",
+  "tags": [
+    "procurement",
+    "servicing"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": "2026-12-20",
+  "linked_project": "Customer service workflow software",
+  "missing": "Reason for the extension not stated.",
+  "private_data_detected": false
+}

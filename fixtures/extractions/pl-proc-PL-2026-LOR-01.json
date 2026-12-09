@@ -1,0 +1,31 @@
+{
+  "category": "signal",
+  "signal_type": "procurement",
+  "event": "Public procurement",
+  "named_bank": "Amber Demo Bank S.A.",
+  "evidence_quote": "dostawa i wdrożenie platformy do obsługi procesu udzielania kredytów detalicznych",
+  "english_summary": "Amber Demo Bank opened a tender for a retail loan origination platform within its lending redesign; bids due 15 December 2026.",
+  "use_case": "loan_origination",
+  "persona": "COO",
+  "dimensions": {
+    "change": 3,
+    "fit": 3,
+    "timing": 3,
+    "access": 2
+  },
+  "confidence": 0.9,
+  "rationale": "Official tender linked to the redesign announced on 7 December, with a dated deadline.",
+  "suggested_angle": "Check bid eligibility with the lending specialists; the COO sponsors the programme.",
+  "tags": [
+    "procurement",
+    "lending"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": "2026-12-15",
+  "linked_project": "Retail loan origination redesign programme",
+  "missing": "Estimated value, evaluation criteria and incumbent not stated.",
+  "private_data_detected": false
+}

@@ -1,0 +1,30 @@
+{
+  "category": "signal",
+  "signal_type": "financial_pressure",
+  "event": "Financial pressure",
+  "named_bank": "Peak Demo Bank",
+  "evidence_quote": "Peak Demo Bank's cost-to-income ratio of 53% is the highest among mid-sized Hungarian lenders",
+  "english_summary": "Analysts say Peak Demo Bank's 53% cost-to-income ratio is the highest among mid-sized Hungarian lenders.",
+  "use_case": "workflow_automation",
+  "persona": "COO",
+  "dimensions": {
+    "change": 2,
+    "fit": 2,
+    "timing": 1,
+    "access": 1
+  },
+  "confidence": 0.7,
+  "rationale": "Press follow-up on the same Q3 cost pressure; corroborates rather than adds a new event.",
+  "suggested_angle": "Same as the Q3 results item.",
+  "tags": [
+    "cost_pressure"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": null,
+  "linked_project": null,
+  "missing": "No new facts beyond Q3 results.",
+  "private_data_detected": false
+}

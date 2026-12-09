@@ -1,0 +1,31 @@
+{
+  "category": "signal",
+  "signal_type": "funding",
+  "event": "Funding availability",
+  "named_bank": "Silver Demo Bank S.A.",
+  "evidence_quote": "va digitaliza fluxul de acordare pentru a procesa volumul suplimentar",
+  "english_summary": "Silver Demo Bank was selected for a (demo) recovery-fund SME guarantee programme worth EUR 150m and plans to digitise its lending flow.",
+  "use_case": "loan_origination",
+  "persona": "Head of Credit",
+  "dimensions": {
+    "change": 2,
+    "fit": 2,
+    "timing": 2,
+    "access": 0
+  },
+  "confidence": 0.7,
+  "rationale": "New funded SME lending volume with a stated intent to digitise origination; no named owner.",
+  "suggested_angle": "Start with SME credit operations on processing the extra guaranteed volume.",
+  "tags": [
+    "funding",
+    "sme_lending"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": null,
+  "linked_project": null,
+  "missing": "Owner, budget split and timetable not stated; single press source.",
+  "private_data_detected": false
+}

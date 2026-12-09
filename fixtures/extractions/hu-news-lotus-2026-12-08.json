@@ -1,0 +1,30 @@
+{
+  "category": "noise",
+  "signal_type": "none",
+  "event": "Middle-management appointment",
+  "named_bank": "Lotus Demo Bank Zrt.",
+  "evidence_quote": "kinevezte új észak-alföldi regionális fiókvezetőjét",
+  "english_summary": "Lotus Demo Bank appointed a new regional branch manager responsible for eight branches.",
+  "use_case": "none",
+  "persona": null,
+  "dimensions": {
+    "change": 0,
+    "fit": 0,
+    "timing": 0,
+    "access": 0
+  },
+  "confidence": 0.85,
+  "rationale": "Regional branch manager is below the target personas and implies no process change.",
+  "suggested_angle": "No action.",
+  "tags": [
+    "appointment"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": null,
+  "linked_project": null,
+  "missing": "Nothing material.",
+  "private_data_detected": false
+}

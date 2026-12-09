@@ -1,0 +1,31 @@
+{
+  "category": "signal",
+  "signal_type": "financial_pressure",
+  "event": "Financial pressure",
+  "named_bank": "Peak Demo Bank Zrt.",
+  "evidence_quote": "The cost-to-income ratio rose to 53% from 48% a year earlier",
+  "english_summary": "Peak Demo Bank's cost-to-income ratio rose to 53% from 48%; it will close 12 branches and digitise routine servicing.",
+  "use_case": "workflow_automation",
+  "persona": "COO",
+  "dimensions": {
+    "change": 2,
+    "fit": 2,
+    "timing": 1,
+    "access": 1
+  },
+  "confidence": 0.75,
+  "rationale": "Material cost deterioration with a stated intent to cut manual back-office work.",
+  "suggested_angle": "Lead with servicing cost per request as branches close, with the COO's office.",
+  "tags": [
+    "cost_pressure",
+    "branch_closures"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": null,
+  "linked_project": null,
+  "missing": "No named programme, owner or budget.",
+  "private_data_detected": false
+}

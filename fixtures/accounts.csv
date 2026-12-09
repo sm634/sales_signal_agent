@@ -1,0 +1,44 @@
+id,name,sector,owner,owner_email,country,assets_eur_bn,aliases,last_contact,open_opportunity
+PL01,Amber Demo Bank,banking,Marta Nowak,pl@example.invalid,PL,2.5,Amber Demo Bank|Amber Demo Bank S.A.,2026-11-19,false
+PL02,Vela Demo Bank,banking,Marta Nowak,pl@example.invalid,PL,3.5,Vela Demo Bank|Vela Demo Bank S.A.,2026-11-06,false
+PL03,Birch Demo Bank,banking,Marta Nowak,pl@example.invalid,PL,4.5,Birch Demo Bank|Birch Demo Bank S.A.,2026-10-24,false
+PL04,Copper Demo Bank,banking,Marta Nowak,pl@example.invalid,PL,5.5,Copper Demo Bank|Copper Demo Bank S.A.,2026-10-11,true
+PL05,Beacon Demo Bank,banking,Marta Nowak,pl@example.invalid,PL,6.5,Beacon Demo Bank|Beacon Demo Bank S.A.,2026-09-28,false
+PL06,Linden Demo Bank,banking,Marta Nowak,pl@example.invalid,PL,7.5,Linden Demo Bank|Linden Demo Bank S.A.,2026-09-15,false
+PL07,Harbour Demo Bank,banking,Marta Nowak,pl@example.invalid,PL,8.5,Harbour Demo Bank|Harbour Demo Bank S.A.,2026-11-21,false
+PL08,Orion Demo Bank,banking,Marta Nowak,pl@example.invalid,PL,9.5,Orion Demo Bank|Orion Demo Bank S.A.,2026-11-08,false
+PL09,Pine Demo Bank,banking,Marta Nowak,pl@example.invalid,PL,10.5,Pine Demo Bank|Pine Demo Bank S.A.,2026-10-26,false
+PL10,Summit Demo Bank,banking,Marta Nowak,pl@example.invalid,PL,11.5,Summit Demo Bank|Summit Demo Bank S.A.,2026-04-21,false
+RO01,Cedar Demo Bank,banking,Ana Marin,ro@example.invalid,RO,2.5,Cedar Demo Bank|Cedar Demo Bank S.A.,2026-11-12,false
+RO02,Argo Demo Bank,banking,Ana Marin,ro@example.invalid,RO,3.5,Argo Demo Bank|Argo Demo Bank S.A.,2026-10-30,false
+RO03,Iris Demo Bank,banking,Ana Marin,ro@example.invalid,RO,4.5,Iris Demo Bank|Iris Demo Bank S.A.,2026-10-17,true
+RO04,Silver Demo Bank,banking,Ana Marin,ro@example.invalid,RO,5.5,Silver Demo Bank|Silver Demo Bank S.A.,2026-10-04,false
+RO05,Delta Demo Bank,banking,Ana Marin,ro@example.invalid,RO,6.5,Delta Demo Bank|Delta Demo Bank S.A.,2026-09-21,false
+RO06,Vista Demo Bank,banking,Ana Marin,ro@example.invalid,RO,7.5,Vista Demo Bank|Vista Demo Bank S.A.,2026-11-27,false
+RO07,Maple Demo Bank,banking,Ana Marin,ro@example.invalid,RO,8.5,Maple Demo Bank|Maple Demo Bank S.A.,2026-11-14,false
+RO08,Terra Demo Bank,banking,Ana Marin,ro@example.invalid,RO,9.5,Terra Demo Bank|Terra Demo Bank S.A.,2026-11-01,false
+RO09,Horizon Demo Bank,banking,Ana Marin,ro@example.invalid,RO,10.5,Horizon Demo Bank|Horizon Demo Bank S.A.,2026-10-19,false
+RO10,Falcon Demo Bank,banking,Ana Marin,ro@example.invalid,RO,11.5,Falcon Demo Bank|Falcon Demo Bank S.A.,2026-10-06,false
+CZ01,Willow Demo Bank,banking,Jan Novak,cz@example.invalid,CZ,2.5,Willow Demo Bank|Willow Demo Bank a.s.,2026-11-05,true
+CZ02,Stone Demo Bank,banking,Jan Novak,cz@example.invalid,CZ,3.5,Stone Demo Bank|Stone Demo Bank a.s.,2026-10-23,false
+CZ03,Aurora Demo Bank,banking,Jan Novak,cz@example.invalid,CZ,4.5,Aurora Demo Bank|Aurora Demo Bank a.s.,2026-10-10,false
+CZ04,Meadow Demo Bank,banking,Jan Novak,cz@example.invalid,CZ,5.5,Meadow Demo Bank|Meadow Demo Bank a.s.,2026-09-27,false
+CZ05,Bridge Demo Bank,banking,Jan Novak,cz@example.invalid,CZ,6.5,Bridge Demo Bank|Bridge Demo Bank a.s.,2026-09-14,false
+CZ06,Aspen Demo Bank,banking,Jan Novak,cz@example.invalid,CZ,7.5,Aspen Demo Bank|Aspen Demo Bank a.s.,2026-11-20,false
+CZ07,Prism Demo Bank,banking,Jan Novak,cz@example.invalid,CZ,8.5,Prism Demo Bank|Prism Demo Bank a.s.,2026-11-07,false
+CZ08,Elm Demo Bank,banking,Jan Novak,cz@example.invalid,CZ,9.5,Elm Demo Bank|Elm Demo Bank a.s.,2026-10-25,false
+CZ09,Nova Demo Bank,banking,Jan Novak,cz@example.invalid,CZ,10.5,Nova Demo Bank|Nova Demo Bank a.s.,2026-10-12,false
+CZ10,Compass Demo Bank,banking,Jan Novak,cz@example.invalid,CZ,11.5,Compass Demo Bank|Compass Demo Bank a.s.,2026-04-21,false
+HU01,Oak Demo Bank,banking,Eva Nagy,hu@example.invalid,HU,2.5,Oak Demo Bank|Oak Demo Bank Zrt.,2026-10-29,false
+HU02,Lotus Demo Bank,banking,Eva Nagy,hu@example.invalid,HU,3.5,Lotus Demo Bank|Lotus Demo Bank Zrt.,2026-10-16,false
+HU03,Peak Demo Bank,banking,Eva Nagy,hu@example.invalid,HU,4.5,Peak Demo Bank|Peak Demo Bank Zrt.,2026-10-03,false
+HU04,Crown Demo Bank,banking,Eva Nagy,hu@example.invalid,HU,5.5,Crown Demo Bank|Crown Demo Bank Zrt.,2026-09-20,false
+HU05,Atlas Demo Bank,banking,Eva Nagy,hu@example.invalid,HU,6.5,Atlas Demo Bank|Atlas Demo Bank Zrt.,2026-11-26,true
+HU06,Reed Demo Bank,banking,Eva Nagy,hu@example.invalid,HU,7.5,Reed Demo Bank|Reed Demo Bank Zrt.,2026-11-13,false
+HU07,Lake Demo Bank,banking,Eva Nagy,hu@example.invalid,HU,8.5,Lake Demo Bank|Lake Demo Bank Zrt.,2026-10-31,false
+HU08,Tulip Demo Bank,banking,Eva Nagy,hu@example.invalid,HU,9.5,Tulip Demo Bank|Tulip Demo Bank Zrt.,2026-10-18,false
+HU09,Mosaic Demo Bank,banking,Eva Nagy,hu@example.invalid,HU,10.5,Mosaic Demo Bank|Mosaic Demo Bank Zrt.,2026-10-05,false
+HU10,River Demo Bank,banking,Eva Nagy,hu@example.invalid,HU,11.5,River Demo Bank|River Demo Bank Zrt.,2026-04-21,false
+PL11,Gravel Demo Bank,banking,Marta Nowak,pl@example.invalid,PL,0.9,Gravel Demo Bank,2026-10-01,false
+RO03,Ghost Demo Bank,banking,Ana Marin,ro@example.invalid,RO,4.0,Ghost Demo Bank,2026-09-14,false
+CZ11,Lantern Demo Insurance,insurance,Jan Novak,cz@example.invalid,CZ,6.2,Lantern Demo Insurance,2026-11-02,false

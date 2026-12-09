@@ -1,0 +1,30 @@
+{
+  "category": "signal",
+  "signal_type": "procurement",
+  "event": "Public procurement",
+  "named_bank": "Bridge Demo Bank a.s.",
+  "evidence_quote": "dodávka systému pro digitální onboarding klientů",
+  "english_summary": "Bridge Demo Bank tendered a digital client onboarding system; bids were due 30 November 2026.",
+  "use_case": "onboarding",
+  "persona": "Head of Digital Onboarding",
+  "dimensions": {
+    "change": 3,
+    "fit": 3,
+    "timing": 3,
+    "access": 2
+  },
+  "confidence": 0.85,
+  "rationale": "Onboarding tender, but observed after the deadline.",
+  "suggested_angle": "Ask who won the award.",
+  "tags": [
+    "procurement"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": "2026-11-30",
+  "linked_project": "Digital client onboarding system",
+  "missing": "Award status unknown.",
+  "private_data_detected": false
+}

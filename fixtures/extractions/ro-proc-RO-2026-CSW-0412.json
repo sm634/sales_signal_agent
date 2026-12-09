@@ -1,0 +1,31 @@
+{
+  "category": "signal",
+  "signal_type": "procurement",
+  "event": "Public procurement",
+  "named_bank": "Cedar Demo Bank S.A.",
+  "evidence_quote": "Termen-limită pentru depunerea ofertelor: 13.12.2026, ora 12:00",
+  "english_summary": "Cedar Demo Bank opened a tender for customer-service workflow software; bids are due 13 December 2026, 12:00.",
+  "use_case": "customer_service",
+  "persona": "Head of Customer Service",
+  "dimensions": {
+    "change": 3,
+    "fit": 3,
+    "timing": 3,
+    "access": 2
+  },
+  "confidence": 0.9,
+  "rationale": "Official open tender for servicing workflow software with a dated submission deadline.",
+  "suggested_angle": "Check bid eligibility and the tender documents with the servicing specialists today.",
+  "tags": [
+    "procurement",
+    "servicing"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": "2026-12-13",
+  "linked_project": "Customer service workflow software",
+  "missing": "Estimated value, evaluation criteria and incumbent not published.",
+  "private_data_detected": false
+}

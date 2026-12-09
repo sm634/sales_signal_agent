@@ -1,0 +1,32 @@
+{
+  "category": "signal",
+  "signal_type": "persona_hiring",
+  "event": "Persona-level hiring",
+  "named_bank": "Iris Demo Bank S.A.",
+  "evidence_quote": "Administrator CRM – configurarea platformei CRM, fluxuri de lucru pentru vânzări și servicii",
+  "english_summary": "Iris Demo Bank is hiring a CRM Administrator and a Loan Origination Business Analyst, both reporting to digital transformation.",
+  "use_case": "crm",
+  "persona": "CRM administrator",
+  "dimensions": {
+    "change": 2,
+    "fit": 3,
+    "timing": 2,
+    "access": 1
+  },
+  "confidence": 0.8,
+  "rationale": "Two target-persona roles at once (CRM admin plus loan-origination BA) imply a CRM and lending workflow build.",
+  "suggested_angle": "With the open opportunity, ask the champion which CRM platform the new admin will run.",
+  "tags": [
+    "hiring",
+    "crm",
+    "lending"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": null,
+  "linked_project": null,
+  "missing": "Platform choice and project timeline not stated.",
+  "private_data_detected": false
+}

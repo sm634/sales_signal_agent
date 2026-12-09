@@ -1,0 +1,293 @@
+{
+  "account": {
+    "id": "LAB-DANUBE",
+    "name": "Danube Bank",
+    "aliases": [
+      "Danube Bank"
+    ],
+    "country": "RO",
+    "state": "standard",
+    "persona": "Maya (AE, Danube Bank)"
+  },
+  "items": [
+    {
+      "source_type": "news",
+      "title": "Danube Bank names a new CIO",
+      "body": "The board named a new CIO. No investment mandate or timetable was announced.",
+      "url": "https://example.org/cio",
+      "days_ago": 2
+    },
+    {
+      "source_type": "earnings",
+      "title": "Quarterly earnings meet expectations",
+      "body": "Operating costs and guidance remain unchanged.",
+      "url": "https://example.org/results",
+      "days_ago": 1
+    },
+    {
+      "source_type": "procurement",
+      "title": "Bank seeks proposals to automate loan applications",
+      "body": "The lending operations team invites proposals for loan application workflow automation. Submissions close in 12 days.",
+      "url": "https://example.org/tender",
+      "days_ago": 0
+    },
+    {
+      "source_type": "press_release",
+      "title": "Bank freezes software purchases",
+      "body": "All new software purchases are on hold. The freeze applies to open tenders pending review.",
+      "url": "https://example.org/freeze",
+      "days_ago": 0,
+      "optional": true
+    }
+  ],
+  "remit_instruction": "For Danube Bank, only post-approval loan servicing qualifies as a signal. Exclude origination-only tenders. Treat leadership changes without a servicing mandate as context only. Retain all evidence and suppression rules.",
+  "remit_marker": "only post-approval loan servicing",
+  "assessments": {
+    "baseline": {
+      "https://example.org/cio": {
+        "category": "signal",
+        "signal_type": "leadership_change",
+        "event": "Executive change",
+        "named_bank": "Danube Bank",
+        "evidence_quote": "Danube Bank names a new CIO",
+        "english_summary": "Danube Bank's board named a new CIO; no investment mandate or timetable was announced.",
+        "use_case": "none",
+        "persona": "CIO",
+        "dimensions": {
+          "change": 2,
+          "fit": 1,
+          "timing": 1,
+          "access": 2
+        },
+        "confidence": 0.7,
+        "rationale": "New CIO is a leadership change, but with no mandate or timetable fit and timing are weak.",
+        "suggested_angle": "Note the appointment; wait for a stated mandate.",
+        "tags": [
+          "leadership"
+        ],
+        "anti_signal_type": "none",
+        "anti_signal_note": null,
+        "needs_human_read": false,
+        "human_read_reason": null,
+        "deadline": null,
+        "linked_project": null,
+        "missing": "Mandate, priorities and timetable not stated.",
+        "private_data_detected": false
+      },
+      "https://example.org/results": {
+        "category": "noise",
+        "signal_type": "none",
+        "event": "Earnings in line",
+        "named_bank": "Danube Bank",
+        "evidence_quote": "Operating costs and guidance remain unchanged.",
+        "english_summary": "Quarterly earnings met expectations; costs and guidance unchanged.",
+        "use_case": "none",
+        "persona": null,
+        "dimensions": {
+          "change": 0,
+          "fit": 0,
+          "timing": 0,
+          "access": 0
+        },
+        "confidence": 0.9,
+        "rationale": "Results in line with no deviation.",
+        "suggested_angle": "No action.",
+        "tags": [
+          "results"
+        ],
+        "anti_signal_type": "none",
+        "anti_signal_note": null,
+        "needs_human_read": false,
+        "human_read_reason": null,
+        "deadline": null,
+        "linked_project": null,
+        "missing": "Nothing material.",
+        "private_data_detected": false
+      },
+      "https://example.org/tender": {
+        "category": "signal",
+        "signal_type": "procurement",
+        "event": "Public procurement",
+        "named_bank": "Danube Bank",
+        "evidence_quote": "invites proposals for loan application workflow automation. Submissions close in 12 days.",
+        "english_summary": "Danube Bank's lending operations team invites proposals for loan application workflow automation; submissions close in 12 days.",
+        "use_case": "loan_origination",
+        "persona": "Head of Credit",
+        "dimensions": {
+          "change": 3,
+          "fit": 3,
+          "timing": 3,
+          "access": 2
+        },
+        "confidence": 0.85,
+        "rationale": "Open request for proposals on a core lending workflow with a 12-day window.",
+        "suggested_angle": "Check bid eligibility with the lending specialists this week.",
+        "tags": [
+          "procurement",
+          "lending"
+        ],
+        "anti_signal_type": "none",
+        "anti_signal_note": null,
+        "needs_human_read": false,
+        "human_read_reason": null,
+        "deadline": null,
+        "linked_project": null,
+        "missing": "Exact closing date is relative (12 days); scope and value not stated.",
+        "private_data_detected": false
+      },
+      "https://example.org/freeze": {
+        "category": "anti_signal",
+        "signal_type": "none",
+        "event": "Software purchase freeze",
+        "named_bank": "Danube Bank",
+        "evidence_quote": "All new software purchases are on hold.",
+        "english_summary": "Danube Bank has put all new software purchases on hold, including open tenders pending review.",
+        "use_case": "none",
+        "persona": null,
+        "dimensions": {
+          "change": 0,
+          "fit": 0,
+          "timing": 0,
+          "access": 0
+        },
+        "confidence": 0.85,
+        "rationale": "A purchasing freeze suppresses outreach even when a tender is open.",
+        "suggested_angle": "Hold outreach; confirm the freeze scope with the account team.",
+        "tags": [
+          "freeze"
+        ],
+        "anti_signal_type": "layoffs_or_freeze",
+        "anti_signal_note": "All new software purchases on hold; open tenders pending review.",
+        "needs_human_read": false,
+        "human_read_reason": null,
+        "deadline": null,
+        "linked_project": null,
+        "missing": "Nothing material.",
+        "private_data_detected": false
+      }
+    },
+    "servicing": {
+      "https://example.org/cio": {
+        "category": "context",
+        "signal_type": "none",
+        "event": "Executive change (context)",
+        "named_bank": "Danube Bank",
+        "evidence_quote": "Danube Bank names a new CIO",
+        "english_summary": "Danube Bank's board named a new CIO; no investment mandate or timetable was announced.",
+        "use_case": "none",
+        "persona": "CIO",
+        "dimensions": {
+          "change": 2,
+          "fit": 0,
+          "timing": 1,
+          "access": 2
+        },
+        "confidence": 0.75,
+        "rationale": "Per the AE's remit, a leadership change without a servicing mandate is context only.",
+        "suggested_angle": "Keep for the account narrative.",
+        "tags": [
+          "leadership"
+        ],
+        "anti_signal_type": "none",
+        "anti_signal_note": null,
+        "needs_human_read": false,
+        "human_read_reason": null,
+        "deadline": null,
+        "linked_project": null,
+        "missing": "Nothing material.",
+        "private_data_detected": false
+      },
+      "https://example.org/results": {
+        "category": "noise",
+        "signal_type": "none",
+        "event": "Earnings in line",
+        "named_bank": "Danube Bank",
+        "evidence_quote": "Operating costs and guidance remain unchanged.",
+        "english_summary": "Quarterly earnings met expectations; costs and guidance unchanged.",
+        "use_case": "none",
+        "persona": null,
+        "dimensions": {
+          "change": 0,
+          "fit": 0,
+          "timing": 0,
+          "access": 0
+        },
+        "confidence": 0.9,
+        "rationale": "Results in line with no deviation.",
+        "suggested_angle": "No action.",
+        "tags": [
+          "results"
+        ],
+        "anti_signal_type": "none",
+        "anti_signal_note": null,
+        "needs_human_read": false,
+        "human_read_reason": null,
+        "deadline": null,
+        "linked_project": null,
+        "missing": "Nothing material.",
+        "private_data_detected": false
+      },
+      "https://example.org/tender": {
+        "category": "context",
+        "signal_type": "none",
+        "event": "Origination tender (out of remit)",
+        "named_bank": "Danube Bank",
+        "evidence_quote": "invites proposals for loan application workflow automation. Submissions close in 12 days.",
+        "english_summary": "Danube Bank invites proposals for loan application workflow automation; submissions close in 12 days.",
+        "use_case": "loan_origination",
+        "persona": null,
+        "dimensions": {
+          "change": 3,
+          "fit": 0,
+          "timing": 3,
+          "access": 2
+        },
+        "confidence": 0.8,
+        "rationale": "Per the AE's remit, origination-only tenders are excluded; this is loan application, not servicing.",
+        "suggested_angle": "Pass to the origination team if relevant; not Maya's remit.",
+        "tags": [
+          "procurement",
+          "out_of_remit"
+        ],
+        "anti_signal_type": "none",
+        "anti_signal_note": null,
+        "needs_human_read": false,
+        "human_read_reason": null,
+        "deadline": null,
+        "linked_project": null,
+        "missing": "Nothing material.",
+        "private_data_detected": false
+      },
+      "https://example.org/freeze": {
+        "category": "anti_signal",
+        "signal_type": "none",
+        "event": "Software purchase freeze",
+        "named_bank": "Danube Bank",
+        "evidence_quote": "All new software purchases are on hold.",
+        "english_summary": "Danube Bank has put all new software purchases on hold, including open tenders pending review.",
+        "use_case": "none",
+        "persona": null,
+        "dimensions": {
+          "change": 0,
+          "fit": 0,
+          "timing": 0,
+          "access": 0
+        },
+        "confidence": 0.85,
+        "rationale": "A purchasing freeze suppresses outreach even when a tender is open.",
+        "suggested_angle": "Hold outreach; confirm the freeze scope with the account team.",
+        "tags": [
+          "freeze"
+        ],
+        "anti_signal_type": "layoffs_or_freeze",
+        "anti_signal_note": "All new software purchases on hold; open tenders pending review.",
+        "needs_human_read": false,
+        "human_read_reason": null,
+        "deadline": null,
+        "linked_project": null,
+        "missing": "Nothing material.",
+        "private_data_detected": false
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "_note": "Expected non-green accounts per simulated day in Replay (fixture) mode with default Signal Scout configuration. Every other fictional account is green.",
+  "1": {"red": ["RO01"], "yellow": ["HU01", "HU03", "PL01", "RO02"]},
+  "2": {"red": ["CZ03", "PL01", "RO01"], "yellow": ["HU01", "HU03", "RO02"]},
+  "3": {"red": ["CZ03", "PL06", "RO01", "RO03"], "yellow": ["HU01", "HU03", "RO02"]},
+  "4": {"red": ["CZ03", "PL06", "RO01", "RO03"], "yellow": ["HU01", "HU03", "PL05", "RO02", "RO04"]}
+}

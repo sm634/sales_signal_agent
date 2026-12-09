@@ -1,0 +1,31 @@
+{
+  "category": "anti_signal",
+  "signal_type": "none",
+  "event": "Competitor deployed",
+  "named_bank": "Willow Demo Bank a.s.",
+  "evidence_quote": "exkluzivní smlouvu na dodávku a implementaci nového systému CRM",
+  "english_summary": "Willow Demo Bank signed an exclusive five-year contract with Rival CRM Systems for a new CRM; implementation starts Q1 2027.",
+  "use_case": "crm",
+  "persona": "Board member for retail",
+  "dimensions": {
+    "change": 0,
+    "fit": 0,
+    "timing": 0,
+    "access": 0
+  },
+  "confidence": 0.85,
+  "rationale": "A competitor CRM was just contracted for five years; outreach on CRM would land badly.",
+  "suggested_angle": "Do not pitch CRM; review the open opportunity and adjacent workflows with the AE's manager.",
+  "tags": [
+    "competitor",
+    "crm"
+  ],
+  "anti_signal_type": "competitor_deployed",
+  "anti_signal_note": "Rival CRM Systems contracted for five years (implementation from Q1 2027).",
+  "needs_human_read": true,
+  "human_read_reason": "Open CRM opportunity is likely lost; a human should decide whether any adjacent scope remains.",
+  "deadline": null,
+  "linked_project": "CRM replacement",
+  "missing": "Contract scope and adjacent workflows not stated.",
+  "private_data_detected": false
+}

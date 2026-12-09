@@ -1,0 +1,397 @@
+{
+  "feeds": [
+    {
+      "feed_id": "pl-results",
+      "scope": "fictional",
+      "source_class": "results",
+      "markets": [
+        "PL"
+      ],
+      "trusted": true,
+      "publisher": "Poland bank investor-relations releases",
+      "description": "official results / IR extracts",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "pl-newsroom",
+      "scope": "fictional",
+      "source_class": "newsroom",
+      "markets": [
+        "PL"
+      ],
+      "trusted": true,
+      "publisher": "Poland bank newsrooms",
+      "description": "bank-published newsroom extracts",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "pl-careers",
+      "scope": "fictional",
+      "source_class": "careers",
+      "markets": [
+        "PL"
+      ],
+      "trusted": true,
+      "publisher": "Poland bank careers pages",
+      "description": "bank-published job adverts (target personas)",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "pl-procurement",
+      "scope": "fictional",
+      "source_class": "procurement",
+      "markets": [
+        "PL"
+      ],
+      "trusted": true,
+      "publisher": "Demo Public Procurement & Supplier Portal (PL)",
+      "description": "official tender notices with structured buyer ID",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "pl-regulator",
+      "scope": "fictional",
+      "source_class": "regulator",
+      "markets": [
+        "PL"
+      ],
+      "trusted": true,
+      "publisher": "Demo Banking Supervisor (PL) decisions register",
+      "description": "regulator decisions with structured subject ID",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "pl-salesnavigator",
+      "scope": "fictional",
+      "source_class": "sales_navigator",
+      "markets": [
+        "PL"
+      ],
+      "trusted": false,
+      "publisher": "Simulated Sales Navigator saved-lead alerts (PL)",
+      "description": "simulated saved-alert export; no LinkedIn scraping",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "pl-press",
+      "scope": "fictional",
+      "source_class": "press",
+      "markets": [
+        "PL"
+      ],
+      "trusted": false,
+      "publisher": "Demo Banking Wire (PL)",
+      "description": "syndicated trade press",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "ro-results",
+      "scope": "fictional",
+      "source_class": "results",
+      "markets": [
+        "RO"
+      ],
+      "trusted": true,
+      "publisher": "Romania bank investor-relations releases",
+      "description": "official results / IR extracts",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "ro-newsroom",
+      "scope": "fictional",
+      "source_class": "newsroom",
+      "markets": [
+        "RO"
+      ],
+      "trusted": true,
+      "publisher": "Romania bank newsrooms",
+      "description": "bank-published newsroom extracts",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "ro-careers",
+      "scope": "fictional",
+      "source_class": "careers",
+      "markets": [
+        "RO"
+      ],
+      "trusted": true,
+      "publisher": "Romania bank careers pages",
+      "description": "bank-published job adverts (target personas)",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "ro-procurement",
+      "scope": "fictional",
+      "source_class": "procurement",
+      "markets": [
+        "RO"
+      ],
+      "trusted": true,
+      "publisher": "Demo Public Procurement & Supplier Portal (RO)",
+      "description": "official tender notices with structured buyer ID",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "ro-regulator",
+      "scope": "fictional",
+      "source_class": "regulator",
+      "markets": [
+        "RO"
+      ],
+      "trusted": true,
+      "publisher": "Demo Banking Supervisor (RO) decisions register",
+      "description": "regulator decisions with structured subject ID",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "ro-salesnavigator",
+      "scope": "fictional",
+      "source_class": "sales_navigator",
+      "markets": [
+        "RO"
+      ],
+      "trusted": false,
+      "publisher": "Simulated Sales Navigator saved-lead alerts (RO)",
+      "description": "simulated saved-alert export; no LinkedIn scraping",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "ro-press",
+      "scope": "fictional",
+      "source_class": "press",
+      "markets": [
+        "RO"
+      ],
+      "trusted": false,
+      "publisher": "Demo Banking Wire (RO)",
+      "description": "syndicated trade press",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "cz-results",
+      "scope": "fictional",
+      "source_class": "results",
+      "markets": [
+        "CZ"
+      ],
+      "trusted": true,
+      "publisher": "Czechia bank investor-relations releases",
+      "description": "official results / IR extracts",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "cz-newsroom",
+      "scope": "fictional",
+      "source_class": "newsroom",
+      "markets": [
+        "CZ"
+      ],
+      "trusted": true,
+      "publisher": "Czechia bank newsrooms",
+      "description": "bank-published newsroom extracts",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "cz-careers",
+      "scope": "fictional",
+      "source_class": "careers",
+      "markets": [
+        "CZ"
+      ],
+      "trusted": true,
+      "publisher": "Czechia bank careers pages",
+      "description": "bank-published job adverts (target personas)",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "cz-procurement",
+      "scope": "fictional",
+      "source_class": "procurement",
+      "markets": [
+        "CZ"
+      ],
+      "trusted": true,
+      "publisher": "Demo Public Procurement & Supplier Portal (CZ)",
+      "description": "official tender notices with structured buyer ID",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "cz-regulator",
+      "scope": "fictional",
+      "source_class": "regulator",
+      "markets": [
+        "CZ"
+      ],
+      "trusted": true,
+      "publisher": "Demo Banking Supervisor (CZ) decisions register",
+      "description": "regulator decisions with structured subject ID",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "cz-salesnavigator",
+      "scope": "fictional",
+      "source_class": "sales_navigator",
+      "markets": [
+        "CZ"
+      ],
+      "trusted": false,
+      "publisher": "Simulated Sales Navigator saved-lead alerts (CZ)",
+      "description": "simulated saved-alert export; no LinkedIn scraping",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "cz-press",
+      "scope": "fictional",
+      "source_class": "press",
+      "markets": [
+        "CZ"
+      ],
+      "trusted": false,
+      "publisher": "Demo Banking Wire (CZ)",
+      "description": "syndicated trade press",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "hu-results",
+      "scope": "fictional",
+      "source_class": "results",
+      "markets": [
+        "HU"
+      ],
+      "trusted": true,
+      "publisher": "Hungary bank investor-relations releases",
+      "description": "official results / IR extracts",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "hu-newsroom",
+      "scope": "fictional",
+      "source_class": "newsroom",
+      "markets": [
+        "HU"
+      ],
+      "trusted": true,
+      "publisher": "Hungary bank newsrooms",
+      "description": "bank-published newsroom extracts",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "hu-careers",
+      "scope": "fictional",
+      "source_class": "careers",
+      "markets": [
+        "HU"
+      ],
+      "trusted": true,
+      "publisher": "Hungary bank careers pages",
+      "description": "bank-published job adverts (target personas)",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "hu-procurement",
+      "scope": "fictional",
+      "source_class": "procurement",
+      "markets": [
+        "HU"
+      ],
+      "trusted": true,
+      "publisher": "Demo Public Procurement & Supplier Portal (HU)",
+      "description": "official tender notices with structured buyer ID",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "hu-regulator",
+      "scope": "fictional",
+      "source_class": "regulator",
+      "markets": [
+        "HU"
+      ],
+      "trusted": true,
+      "publisher": "Demo Banking Supervisor (HU) decisions register",
+      "description": "regulator decisions with structured subject ID",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "hu-salesnavigator",
+      "scope": "fictional",
+      "source_class": "sales_navigator",
+      "markets": [
+        "HU"
+      ],
+      "trusted": false,
+      "publisher": "Simulated Sales Navigator saved-lead alerts (HU)",
+      "description": "simulated saved-alert export; no LinkedIn scraping",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "hu-press",
+      "scope": "fictional",
+      "source_class": "press",
+      "markets": [
+        "HU"
+      ],
+      "trusted": false,
+      "publisher": "Demo Banking Wire (HU)",
+      "description": "syndicated trade press",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "eu-press",
+      "scope": "fictional",
+      "source_class": "press",
+      "markets": [
+        "PL",
+        "RO",
+        "CZ",
+        "HU"
+      ],
+      "trusted": false,
+      "publisher": "Demo EU Banking Digest",
+      "description": "pan-EU trade press",
+      "simulated": true,
+      "method": "timestamped JSONL snapshot replay"
+    },
+    {
+      "feed_id": "pko-ir",
+      "scope": "real_historical",
+      "source_class": "official_results",
+      "markets": [
+        "PL"
+      ],
+      "trusted": true,
+      "publisher": "PKO Bank Polski S.A. investor relations (current reports)",
+      "description": "real, bundled verified excerpt; historical replay only",
+      "simulated": false,
+      "method": "bundled excerpt verified against pkobp.pl on 2026-12-06"
+    }
+  ]
+}

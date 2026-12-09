@@ -1,0 +1,30 @@
+[
+  {
+    "source_id": "cz-news-meadow-2026-10-12",
+    "account_id": "CZ04",
+    "score": 2.1,
+    "colour": "yellow",
+    "policy_reasons": [
+      "named programme: score 2.10 vs standard thresholds → yellow"
+    ],
+    "reviewer": "Jan Novak",
+    "verdict": "useful",
+    "reason": "Named programme with an accountable operations owner; led to a discovery meeting.",
+    "outcome": "meeting",
+    "at_utc": "2026-10-14T10:00:00Z"
+  },
+  {
+    "source_id": "ro-careers-delta-2026-10-20",
+    "account_id": "RO05",
+    "score": 0.0,
+    "colour": "green",
+    "policy_reasons": [
+      "noise: discarded (not reported, not counted)"
+    ],
+    "reviewer": "Ana Marin",
+    "verdict": "dismissed",
+    "reason": "Generic digital job advert; no named programme, leadership change or remit shift.",
+    "outcome": "unknown",
+    "at_utc": "2026-10-21T09:30:00Z"
+  }
+]

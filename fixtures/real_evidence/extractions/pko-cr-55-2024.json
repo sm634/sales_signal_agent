@@ -1,0 +1,30 @@
+{
+  "category": "context",
+  "signal_type": "none",
+  "event": "Strategy approved",
+  "named_bank": "PKO Bank Polski S.A.",
+  "evidence_quote": "on 24 October 2024 it approved the strategy",
+  "english_summary": "PKO Bank Polski's Management Board approved the Group strategy for 2025-2027 on 24 October 2024.",
+  "use_case": "internal_service",
+  "persona": "Strategy / transformation office",
+  "dimensions": {
+    "change": 2,
+    "fit": 1,
+    "timing": 0,
+    "access": 1
+  },
+  "confidence": 0.8,
+  "rationale": "A new multi-year strategy is useful narrative, but no named programme, owner or window is evidenced. The strategy page (background, separate source) mentions simplifying operations.",
+  "suggested_angle": "Ask which processes the strategy puts in scope before treating it as a signal.",
+  "tags": [
+    "strategy"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": null,
+  "linked_project": "Group strategy 2025-2027",
+  "missing": "No named programme, budget, timeline or procurement; scope of simplification unknown.",
+  "private_data_detected": false
+}

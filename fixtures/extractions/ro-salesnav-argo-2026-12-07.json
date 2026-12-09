@@ -1,0 +1,31 @@
+{
+  "category": "signal",
+  "signal_type": "leadership_change",
+  "event": "Executive change",
+  "named_bank": "Argo Demo Bank",
+  "evidence_quote": "New role: Head of Digital Onboarding, Argo Demo Bank",
+  "english_summary": "A saved lead started as Head of Digital Onboarding at Argo Demo Bank in December 2026 (self-reported).",
+  "use_case": "onboarding",
+  "persona": "Head of Digital Onboarding",
+  "dimensions": {
+    "change": 3,
+    "fit": 2,
+    "timing": 2,
+    "access": 2
+  },
+  "confidence": 0.7,
+  "rationale": "New onboarding leader in the first 90 days, a classic review window; remit is self-reported.",
+  "suggested_angle": "Confirm whether the role owns end-to-end account opening before any outreach.",
+  "tags": [
+    "leadership",
+    "onboarding"
+  ],
+  "anti_signal_type": "none",
+  "anti_signal_note": null,
+  "needs_human_read": false,
+  "human_read_reason": null,
+  "deadline": null,
+  "linked_project": null,
+  "missing": "Remit, reporting line and priorities not stated.",
+  "private_data_detected": false
+}
